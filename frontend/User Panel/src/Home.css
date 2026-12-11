@@ -1,0 +1,255 @@
+html,
+body,
+#root{
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+.home-page {
+    min-height: 100vh;
+    width: 100%;
+    background: #f4f7ff;
+    color: #14213d;
+    overflow-x: hidden;
+}
+.home-container {
+    max-width: 1400px;
+    padding-top: 35px;
+    padding-bottom: 50px;
+}
+.navbar {
+    min-height: 75px;
+}
+.home-logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #101d3a !important;
+}
+.home-nav-link {
+    color: #155eef;
+    font-weight: 600;
+    padding: 10px 22px !important;
+    border-radius: 9px;
+}
+
+.home-nav-link:hover {
+    background: #155eef;
+    color: white;
+}
+.home-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.home-heading h1 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #10203e;
+    margin-bottom: 8px;
+}
+.home-heading p {
+    color: #64748b;
+    font-size: 17px;
+}
+.home-search,
+.home-filter {
+    height: 48px;
+    border: 1px solid #dce4f2;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+    padding-left: 15px;
+}
+.home-search:focus,
+.home-filter:focus {
+    border-color: #155eef;
+    box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.12);
+}
+.product-card {
+    height: 100%;
+    background: white;
+    border: 1px solid #e1e8f3;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(20, 40, 80, 0.06);
+    transition: all 0.3s ease;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(20, 40, 80, 0.12);
+}
+.product-image-box {
+    width: 100%;
+    height: 210px;
+    position: relative;
+    background: #f8faff;
+    padding: 10px;
+    overflow: hidden;
+}
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.discount-label {
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    background: #ff3b3b;
+    color: white;
+    padding: 5px 9px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+}
+.product-info {
+    padding: 13px;
+}
+.product-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: #101d36;
+    min-height: 40px;
+    margin-bottom: 8px;
+}
+.product-prices {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.selling-price {
+    font-size: 17px;
+    font-weight: 800;
+    color: #159447;
+}
+.mrp-price {
+    font-size: 13px;
+    color: #7b879c;
+    text-decoration: line-through;
+}
+.buy-btn {
+    width: 100%;
+    background: #155eef;
+    border: none;
+    border-radius: 9px;
+    padding: 10px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.buy-btn:hover {
+    background: #104ac4;
+}
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .home-container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .product-image-box {
+        height: 180px;
+    }
+
+    .product-info {
+        padding: 10px;
+    }
+
+    .product-name {
+        font-size: 15px;
+    }
+
+    .selling-price {
+        font-size: 16px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .home-container {
+        padding: 20px 12px 35px;
+    }
+
+    .home-logo {
+        font-size: 21px;
+    }
+
+    .home-heading {
+        margin-bottom: 22px;
+    }
+
+    .home-heading h1 {
+        font-size: 27px;
+    }
+
+    .home-heading p {
+        font-size: 14px;
+    }
+
+    .home-search,
+    .home-filter {
+        height: 44px;
+        font-size: 14px;
+    }
+
+    .product-image-box {
+        height: 145px;
+        padding: 7px;
+    }
+
+    .product-info {
+        padding: 9px;
+    }
+
+    .product-name {
+        font-size: 14px;
+        min-height: 36px;
+        margin-bottom: 6px;
+    }
+
+    .product-prices {
+        gap: 5px;
+        margin-bottom: 9px;
+    }
+
+    .selling-price {
+        font-size: 14px;
+    }
+
+    .mrp-price {
+        font-size: 11px;
+    }
+
+    .buy-btn {
+        font-size: 13px;
+        padding: 8px 4px;
+    }
+
+    .discount-label {
+        top: 7px;
+        left: 7px;
+        font-size: 10px;
+        padding: 4px 6px;
+    }
+}
+@media (max-width: 380px) {
+
+    .product-image-box {
+        height: 120px;
+    }
+
+    .product-name {
+        font-size: 12px;
+    }
+
+    .selling-price {
+        font-size: 13px;
+    }
+
+    .buy-btn {
+        font-size: 12px;
+    }
+}
